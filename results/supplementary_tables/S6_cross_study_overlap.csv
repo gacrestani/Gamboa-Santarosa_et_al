@@ -1,0 +1,27 @@
+"level","criterion","comparison","set1","set2","set3","universe","observed","expected","fold","p_value","method","go_within_term_gene_jaccard"
+"Gene","FWER 0.05","This study x Carnes",2079,1922,NA,25078,369,159.34,2.32,6.3331994284955e-57,"hypergeometric",NA
+"Gene","FWER 0.05","This study x Fabian",2079,861,NA,25078,67,71.38,0.94,0.726844224644817,"hypergeometric",NA
+"Gene","FWER 0.05","This study x Fabian x Carnes",2079,861,1922,25078,24,5.47,4.39,9.99900009999e-05,"monte_carlo_B10000",NA
+"Gene","FWER 0.01","This study x Carnes",571,1922,NA,25078,94,43.76,2.15,1.26052336110645e-12,"hypergeometric",NA
+"Gene","FWER 0.01","This study x Fabian",571,861,NA,25078,11,19.6,0.56,0.98851013307522,"hypergeometric",NA
+"Gene","FWER 0.01","This study x Fabian x Carnes",571,861,1922,25078,7,1.502,4.66,0.0010998900109989,"monte_carlo_B10000",NA
+"Gene","FWER 0.001","This study x Carnes",178,1922,NA,25078,29,13.64,2.13,8.95440024434743e-05,"hypergeometric",NA
+"Gene","FWER 0.001","This study x Fabian",178,861,NA,25078,0,6.11,0,1,"hypergeometric",NA
+"Gene","FWER 0.001","This study x Fabian x Carnes",178,861,1922,25078,0,0.468,0,1,"monte_carlo_B10000",NA
+"Gene","n/a","Fabian x Carnes",861,1922,NA,25078,156,65.99,2.36,1.62207645271053e-24,"hypergeometric",NA
+"GO-BP","nominal P<0.05","This study x Carnes",184,730,NA,2791,94,48.13,1.95,6.29913542785477e-14,"hypergeometric",0.187
+"GO-BP","nominal P<0.05","This study x Fabian",184,468,NA,2791,47,30.85,1.52,0.00114794481950235,"hypergeometric",0.077
+"GO-BP","nominal P<0.05","Fabian x Carnes",468,730,NA,2791,294,122.41,2.4,2.6345627407687e-77,"hypergeometric",0.12
+"GO-BP","nominal P<0.05","This study x Fabian x Carnes",184,468,730,2791,41,8.07,5.08,9.99900009999e-05,"monte_carlo_B10000",NA
+"GO-BP","FDR<0.05","This study x Carnes",0,359,NA,2791,0,0,NA,1,"hypergeometric",NA
+"GO-BP","FDR<0.05","This study x Fabian",0,130,NA,2791,0,0,NA,1,"hypergeometric",NA
+"GO-BP","FDR<0.05","Fabian x Carnes",130,359,NA,2791,95,16.72,5.68,2.30634141593444e-60,"hypergeometric",NA
+"GO-BP","FDR<0.05","This study x Fabian x Carnes",0,130,359,2791,0,0,NA,1,"monte_carlo_B10000",NA
+"KEGG","nominal P<0.05","This study x Carnes",15,8,NA,134,1,0.9,1.12,0.623622582433581,"hypergeometric",NA
+"KEGG","nominal P<0.05","This study x Fabian",15,8,NA,134,0,0.9,0,1,"hypergeometric",NA
+"KEGG","nominal P<0.05","Fabian x Carnes",8,8,NA,134,1,0.48,2.09,0.397256766300909,"hypergeometric",NA
+"KEGG","nominal P<0.05","This study x Fabian x Carnes",15,8,8,134,0,0.053,0,1,"monte_carlo_B10000",NA
+"KEGG","FDR<0.05","This study x Carnes",10,1,NA,134,0,0.07,0,1,"hypergeometric",NA
+"KEGG","FDR<0.05","This study x Fabian",10,0,NA,134,0,0,NA,1,"hypergeometric",NA
+"KEGG","FDR<0.05","Fabian x Carnes",0,1,NA,134,0,0,NA,1,"hypergeometric",NA
+"KEGG","FDR<0.05","This study x Fabian x Carnes",10,0,1,134,0,0,NA,1,"monte_carlo_B10000",NA

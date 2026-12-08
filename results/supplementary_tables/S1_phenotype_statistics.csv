@@ -1,0 +1,53 @@
+phenotype,test,term,estimate,ratio,ratio_type,df,p_value
+Mortality rate,Cox Proportional-Hazards,Regime,-1.8819,0.1523,hazard ratio,1,2.22e-16
+Mortality rate,Cox Proportional-Hazards,Ancestry,-0.0219,0.9783,hazard ratio,1,0.7972
+Mortality rate,Cox Proportional-Hazards,Sex,0.574,1.7753,hazard ratio,1,2.22e-16
+Longevity,Linear Model,Regime,23.3864,NA,NA,1,6.615e-16
+Longevity,Linear Model,Ancestry,1.6027,NA,NA,1,0.344
+Longevity,Linear Model,Sex,-5.9846,NA,NA,1,1.315e-5
+Longevity,Linear Model,Regime:Ancestry,-2.8886,NA,NA,1,0.2297
+Development time,Linear Model,Regime,27.6538,NA,NA,1,9.385e-16
+Development time,Linear Model,Ancestry,-0.1614,NA,NA,1,0.9361
+Development time,Linear Model,Sex,3.8892,NA,NA,1,0.009332
+Development time,Linear Model,Regime:Ancestry,-8.4759,NA,NA,1,0.004971
+Fecundity (daily average),Linear Model,Regime,5.8835,NA,NA,1,0.005299
+Fecundity (daily average),Linear Model,Ancestry,3.2099,NA,NA,1,0.09766
+Fecundity (daily average),Linear Model,Regime:Ancestry,1.8225,NA,NA,1,0.4902
+"Fecundity (early, days 1-21)",Linear Model,Regime,14.0409,NA,NA,1,4.851e-7
+"Fecundity (early, days 1-21)",Linear Model,Ancestry,4.9738,NA,NA,1,0.01127
+"Fecundity (early, days 1-21)",Linear Model,Regime:Ancestry,1.7825,NA,NA,1,0.4786
+"Fecundity (late, days 22+)",Linear Model,Regime,6.0836,NA,NA,1,6.229e-4
+"Fecundity (late, days 22+)",Linear Model,Ancestry,0.8392,NA,NA,1,0.5667
+"Fecundity (late, days 22+)",Linear Model,Regime:Ancestry,-0.5449,NA,NA,1,0.7917
+Fecundity (lifetime total),Linear Model,Regime,591.78,NA,NA,1,1.507e-7
+Fecundity (lifetime total),Linear Model,Ancestry,78.765,NA,NA,1,0.2571
+Fecundity (lifetime total),Linear Model,Regime:Ancestry,-0.54,NA,NA,1,0.9955
+Immune defense,GLM (binomial),Regime,-1.7287,0.1775,odds ratio,1,5.724e-16
+Immune defense,GLM (binomial),Ancestry,-0.0303,0.9702,odds ratio,1,0.7636
+Immune defense,GLM (binomial),Sex,-0.0745,0.9283,odds ratio,1,0.2613
+Immune defense,GLM (binomial),Regime:Ancestry,0.1978,1.2187,odds ratio,1,0.139
+Immune defense,GLM (binomial),Infection,4.4774,88.0099,odds ratio,1,2.22e-16
+Immune defense,GLM (binomial),Regime:Infection,0.4469,1.5634,odds ratio,1,0.03852
+Weight,Linear Model,Regime,1.9817,NA,NA,1,6.756e-6
+Weight,Linear Model,Ancestry,-0.392,NA,NA,1,0.3029
+Weight,Linear Model,Sex,-3.0338,NA,NA,1,2.219e-13
+Weight,Linear Model,Regime:Ancestry,0.0043,NA,NA,1,0.9935
+Starvation resistance,Linear Model,Regime,30.99,NA,NA,1,3.787e-11
+Starvation resistance,Linear Model,Ancestry,-4.095,NA,NA,1,0.2207
+Starvation resistance,Linear Model,Sex,-35.8388,NA,NA,1,2.22e-16
+Starvation resistance,Linear Model,Regime:Ancestry,4.1625,NA,NA,1,0.3763
+Desiccation resistance,Linear Model,Regime,4.9389,NA,NA,1,4.949e-10
+Desiccation resistance,Linear Model,Ancestry,-0.9636,NA,NA,1,0.1061
+Desiccation resistance,Linear Model,Sex,-3.2518,NA,NA,1,2.618e-9
+Desiccation resistance,Linear Model,Regime:Ancestry,1.5686,NA,NA,1,0.06446
+Mortality rate (generation 12),Cox Proportional-Hazards,Regime,-0.8631,0.4219,hazard ratio,1,1.94e-5
+Mortality rate (generation 12),Cox Proportional-Hazards,Ancestry,-0.1242,0.8832,hazard ratio,1,0.4471
+Mortality rate (generation 12),Cox Proportional-Hazards,Sex,-0.0145,0.9856,hazard ratio,1,0.863
+Longevity (generation 12),Linear Model,Regime,7.5059,NA,NA,1,0.002298
+Longevity (generation 12),Linear Model,Ancestry,1.1852,NA,NA,1,0.6068
+Longevity (generation 12),Linear Model,Sex,1.2567,NA,NA,1,0.4414
+Longevity (generation 12),Linear Model,Regime:Ancestry,0.2012,NA,NA,1,0.9506
+Development time (generation 14),Linear Model,Regime,10.6865,NA,NA,1,0.001778
+Development time (generation 14),Linear Model,Ancestry,-0.772,NA,NA,1,0.8083
+Development time (generation 14),Linear Model,Sex,3.1964,NA,NA,1,0.1613
+Development time (generation 14),Linear Model,Regime:Ancestry,5.9843,NA,NA,1,0.189
